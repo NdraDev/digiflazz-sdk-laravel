@@ -1,0 +1,66 @@
+{
+    "name": "ndradev/digiflazz-sdk-laravel",
+    "description": "Laravel SDK for DigiFlazz API - Professional wrapper for DigiFlazz payment gateway",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "digiflazz",
+        "payment",
+        "gateway",
+        "sdk",
+        "api",
+        "pulsa",
+        "ppob"
+    ],
+    "authors": [
+        {
+            "name": "NadrDev",
+            "email": "nadradev@example.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0|^11.0",
+        "guzzlehttp/guzzle": "^7.8"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5",
+        "orchestra/testbench": "^8.0|^9.0",
+        "laravel/pint": "^1.14",
+        "phpstan/phpstan": "^1.10"
+    },
+    "autoload": {
+        "psr-4": {
+            "NadrDev\\Digiflazz\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "NadrDev\\Digiflazz\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "NadrDev\\Digiflazz\\Providers\\DigiflazzServiceProvider"
+            ],
+            "aliases": {
+                "Digiflazz": "NadrDev\\Digiflazz\\Facades\\Digiflazz"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "sort-packages": true,
+        "optimize-autoloader": true,
+        "preferred-install": "dist"
+    },
+    "scripts": {
+        "test": "phpunit",
+        "lint": "pint",
+        "analyse": "phpstan analyse"
+    }
+}
